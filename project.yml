@@ -25,6 +25,9 @@ targets:
         product: GRDB
       - package: CoreXLSX
         product: CoreXLSX
+    info:
+      properties:
+        UILaunchScreen: {}
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.eduardtavalbi.lmr
