@@ -28,13 +28,16 @@ targets:
     info:
       properties:
         UILaunchScreen: {}
+    info:
+      path: LMR-Info.plist
+      properties:
+        CFBundleDisplayName: L.M.R.
+        NSMicrophoneUsageDescription: L.M.R. uses the microphone to record and check your pronunciation.
+        NSSpeechRecognitionUsageDescription: L.M.R. uses speech recognition to compare the spoken word with the vocabulary card.
+        UILaunchScreen: {}
     settings:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.eduardtavalbi.lmr
-        INFOPLIST_KEY_CFBundleDisplayName: L.M.R.
-        INFOPLIST_KEY_NSMicrophoneUsageDescription: L.M.R. uses the microphone to record and check your pronunciation.
-        INFOPLIST_KEY_NSSpeechRecognitionUsageDescription: L.M.R. uses speech recognition to compare the spoken word with the vocabulary card.
-        GENERATE_INFOPLIST_FILE: YES
         SWIFT_VERSION: "5.0"
         TARGETED_DEVICE_FAMILY: "1"
         IPHONEOS_DEPLOYMENT_TARGET: "17.0"
