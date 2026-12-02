@@ -26,9 +26,6 @@ targets:
       - package: CoreXLSX
         product: CoreXLSX
     info:
-      properties:
-        UILaunchScreen: {}
-    info:
       path: LMR-Info.plist
       properties:
         CFBundleDisplayName: L.M.R.
